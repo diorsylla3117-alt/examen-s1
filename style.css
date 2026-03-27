@@ -1,0 +1,39 @@
+body{
+    background-color:  skyblue;
+}
+.nuange{
+    color: white; 
+    font-size: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centre les nuages horizontalement et verticalement */
+    /* margin-top: 7%; */
+    animation: bouger 4s linear infinite; /* Applique l'animation "bouger" avec une durée de 5 secondes, un timing linéaire et une répétition infinie */
+}
+.nuange i{
+    margin: 0 40px; /* Espacement horizontal entre les nuages */
+}
+@keyframes bouger {
+    0%{
+        transform: translateY(0); /* Position de départ */
+    }
+    50%{
+        transform: translateY(50px); /* Position intermédiaire (déplacement vers le bas) */
+    }
+    100%{
+        transform: translateY(0px); /* Position de fin (retour à la position de départ) */
+    }
+}
+.sun{
+    color: yellow;
+    font-size: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -5%;
+    margin-left: 80%;
+}
+.fa-cloud1 {
+    font-size: 80px;
+    margin-bottom: 10px;
+}
